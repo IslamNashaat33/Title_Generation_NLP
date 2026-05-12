@@ -1,0 +1,10 @@
+# Core
+numpy
+scikit-learn
+
+# Hugging Face dataset loader
+datasets
+
+# Model training
+# Install the right TensorFlow build for your Python/OS (CPU-only on Windows by default)
+tensorflow
