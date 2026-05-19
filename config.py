@@ -80,6 +80,6 @@ LABEL_SMOOTHING = 0.1           # Soften one-hot targets for better generalizati
 # ─────────────────────────────────────────────
 # Inference / Decoding
 # ─────────────────────────────────────────────
-MAX_TITLE_LENGTH = 6           # Maximum tokens in a generated title
+MAX_TITLE_LENGTH = 15           # Maximum tokens in a generated title
 BEAM_WIDTH = 5                  # Beam search width (1 = greedy)
 LENGTH_PENALTY_ALPHA = 0.6      # Length normalization exponent for beam search

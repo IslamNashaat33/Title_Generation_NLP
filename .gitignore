@@ -40,5 +40,10 @@ checkpoint
 *.temp
 
 # Local notebooks
-notepad/
-notepad/*
+notebook/
+notebook/*
+
+manual.py
+create_report.py
+message.html
+presentation.html

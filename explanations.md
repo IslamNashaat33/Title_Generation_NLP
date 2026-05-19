@@ -54,7 +54,7 @@ Sequence-to-Sequence (Seq2Seq) is a neural network architecture designed to tran
 7. Generation stops when `<end>` is produced or max length is reached
 
 ### The Bottleneck Problem
-Without attention, the entire input sequence must be compressed into a single fixed-size vector (the final LSTM state). This is problematic for long inputs — information gets lost. **Attention solves this.**
+Without attention, the entire input sequence must be cormation gets lost. **Attention solves this.**
 
 ---
 
@@ -62,7 +62,7 @@ Without attention, the entire input sequence must be compressed into a single fi
 
 ### The Problem Without Attention
 Imagine compressing a 200-word conversation into a single 512-dimensional vector. Critical details (restaurant name, location, price) may be lost. The decoder has to generate a title from this compressed representation.
-
+ompressed into a single fixed-size vector (the final LSTM state). This is problematic for long inputs — inf
 ### How Attention Works
 
 Instead of relying only on the final encoder state, attention lets the decoder **look back at ALL encoder positions** at every generation step.
