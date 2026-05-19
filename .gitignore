@@ -1,0 +1,45 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+
+# Local data / artifacts
+saved_models/
+glove.6B.200d.txt
+
+# Hugging Face / datasets cache (optional; huge)
+.cache/
+
+# TensorFlow / Keras artifacts
+*.h5
+*.ckpt
+*.pb
+*.tflite
+*.weights.h5
+checkpoint
+
+# Temporary files
+*.tmp
+*.temp
+
+medium_articles/
+medium_articles/*
+medium_articles.csv
+medium_articles.csv.zip
